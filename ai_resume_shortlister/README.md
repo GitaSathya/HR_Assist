@@ -16,7 +16,7 @@ This project is an AI-powered resume shortlister that helps recruiters and hirin
 
 1. Clone the repository:
    ```sh
-   git clone https://github.com/your_username/ai-resume-shortlister.git
+   git clone https://github.com/GitaSathya/HR_Assist.git
    ```
 2. Navigate to the project directory:
    ```sh
@@ -32,7 +32,7 @@ This project is an AI-powered resume shortlister that helps recruiters and hirin
 To run the resume shortlisting pipeline, execute the following command:
 
 ```sh
-python run_pipeline.py
+python3 run_pipeline.py
 ```
 
 This will perform the following steps:
