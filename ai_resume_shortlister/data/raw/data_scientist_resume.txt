@@ -1,0 +1,19 @@
+
+Jane Smith
+Data Scientist
+
+Summary:
+Data scientist with a strong background in machine learning and statistics.
+
+Experience:
+- Data Scientist at Netflix (2021-Present)
+- Data Scientist Intern at Airbnb (2020)
+
+Education:
+- Master of Science in Data Science from New York University (2021)
+- Bachelor of Science in Statistics from University of California, Berkeley (2019)
+
+Skills:
+- Python, R
+- Scikit-learn, TensorFlow, PyTorch
+- SQL, Spark
